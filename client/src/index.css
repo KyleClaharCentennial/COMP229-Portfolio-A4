@@ -1,0 +1,156 @@
+/* Global styles for the portfolio */
+:root {
+  --primary: #2c5282;
+  --text: #1a202c;
+  --bg: #f7fafc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* Navigation bar */
+nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 12px 32px;
+  background: var(--primary);
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Page content */
+section {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+h1 {
+  color: var(--primary);
+}
+article {
+  background: white;
+  padding: 16px;
+  margin-bottom: 16px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+}
+img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+/* Buttons and links styled as buttons */
+button {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+button:hover {
+  opacity: 0.9;
+}
+
+/* Contact form */
+.contact-info {
+  background: white;
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+}
+form label {
+  display: block;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+form input,
+form textarea {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+  font: inherit;
+}
+form textarea {
+  min-height: 120px;
+}
+/* Home page highlight cards */
+.highlights {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 32px;
+}
+/* Small screens: let the nav wrap and tighten spacing */
+@media (max-width: 600px) {
+  nav {
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 12px 16px;
+  }
+  section {
+    padding: 24px 16px;
+  }
+  h1 {
+    font-size: 1.6rem;
+  }
+}
+
+.auth-form {
+  max-width: 420px;
+  margin: 48px auto;
+  padding: 28px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+.auth-form h2 {
+  margin-top: 0;
+  color: #2c5282;
+}
+.auth-form label {
+  display: block;
+  margin-bottom: 14px;
+  font-weight: 600;
+}
+.auth-form input {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 6px;
+  padding: 10px;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+.auth-form button {
+  width: 100%;
+  margin-top: 6px;
+}
+
+.records-page { max-width: 860px; margin: 32px auto; padding: 0 16px; }
+.record-form, .record-card { background: #fff; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); padding: 20px; margin-bottom: 18px; }
+.record-form label { display: block; margin-bottom: 12px; font-weight: 600; }
+.record-form input, .record-form textarea { display: block; width: 100%; box-sizing: border-box; margin-top: 6px; padding: 10px; border: 1px solid #cbd5e0; border-radius: 6px; font-size: 1rem; }
+.record-actions { display: flex; gap: 8px; }
+.form-error { color: #c53030; }
