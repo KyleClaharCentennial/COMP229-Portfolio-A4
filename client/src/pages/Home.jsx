@@ -22,6 +22,7 @@ function Home() {
 
       {/* Short tagline, e.g. your program or focus */}
       <p>Software Engineering Technology student</p>
+      <p>Now deployed to the cloud with automatic updates from GitHub.</p>
 
       {/* Mission statement */}
       <h2>My Mission</h2>
